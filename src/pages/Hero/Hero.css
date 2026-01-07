@@ -1,0 +1,47 @@
+.hero {
+  background-image: url("../../assets/hero-image.png");
+  height: 696px;
+}
+
+.hero-container {
+  width: 571px;
+  height: 176px;
+  padding: 260px 64px;
+  text-align: start;
+}
+
+.hero-header {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 0.67;
+  color: var(--inputs-color);
+  margin: 0;
+}
+
+.hero-description {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  color: var(--inputs-color);
+  margin-bottom: 40px;
+  margin-top: 16px;
+}
+
+.hero-view-button {
+  border-radius: 200px;
+  border: none;
+  padding: 16px 48px;
+  width: 173px;
+  height: 56px;
+  background-color: var(--button-color);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--white);
+}
+
+.hero-view-button:hover {
+  background-color: var(--button-hover-color);
+  cursor: pointer;
+}
