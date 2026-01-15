@@ -1,0 +1,37 @@
+.select-location-input {
+  position: relative;
+}
+
+.select-location-input select {
+  border-radius: 12px;
+  border: none;
+  padding: 18px 218px 18px 20px;
+  width: 360px;
+  height: 56px;
+  background: var(--inputs-color);
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  padding-left: 50px;
+  padding-right: 12px;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--main-color);
+}
+
+.select-location-input select::-ms-expand {
+  display: none;
+}
+
+.select-location-input:focus,
+.select-location-input:active,
+.select-location-input:hover {
+  border: none;
+}
+
+.icon-map {
+  position: absolute;
+  left: 4%;
+  top: 34%;
+}
